@@ -1,0 +1,534 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>GPSWpts-2026-09-08</name>
+	<open>1</open>
+	<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1327"></atom:link>
+	<Style id="waypoint">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+			</Icon>
+		</IconStyle>
+	</Style>
+	<Style id="waypoint0">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+			</Icon>
+		</IconStyle>
+	</Style>
+	<Style id="waypoint00">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+			</Icon>
+		</IconStyle>
+	</Style>
+	<Folder>
+		<name>Waypoints</name>
+		<open>1</open>
+		<Placemark>
+			<name>suraj tea stall</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T15:59:20Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint0</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>3.7900925</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.69229318999999,26.18412791,44.81313895371979</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Ganesh tea stall</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T16:15:22Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint0</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>3.7900925</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.69128861999998,26.18390635,55.6938491456775</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Maa bagala tea stall</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T16:17:32Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint0</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>3.7900925</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.68992403000001,26.18417747,64.5165227055314</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>2 sister&apos;s kitchen</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T16:22:07Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint0</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>3.7900925</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.68975783,26.18655329,65.4729679503773</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>coffee shop( near library)</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T16:37:58Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint0</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>3.7900925</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.69338214,26.18964408,45.25980902473555</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>paanipuri (market complex)</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T16:53:55Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint0</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>3.7900925</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.68793033999999,26.19538866,35.39384526606162</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>New Lauriat multi-cuisine restraunt</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T16:59:33Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint0</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>3.7900925</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.68783784999999,26.19529651,48.51570333189462</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Dhansiri canteen</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T17:16:45Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint0</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>3.7900925</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.69816002,26.19406419,67.69653744941057</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>lohit canteen</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T17:27:35Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint0</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>3.7900925</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.69805727000002,26.18913731,29.18831083848876</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Dihing canteen</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T17:37:52Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint0</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>9.935046</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.69982646,26.18822908,47.38456660010215</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Dominos</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T17:46:45Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint0</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>3.7900925</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.70028566000001,26.18757022,54.48120068637194</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>KFC</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T17:47:20Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint0</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>3.7900925</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.70043923,26.18770953,55.39174519044126</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Mahalaxmi tea stall</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T17:51:48Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint0</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>3.7900925</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.69633356,26.18379584,57.39230529751026</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>hashtag and Hapns</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T15:51:49Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint00</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>3.7900925</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<gx:balloonVisibility>1</gx:balloonVisibility>
+			<Point>
+				<coordinates>91.69284817,26.18605122,63.24236184929285</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>RK coffee stall</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T16:27:34Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint00</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>3.7900925</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.69169565999999,26.18868022,69.1518534667282</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Miss Baruah food and restaurant</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T16:31:53Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint00</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>3.7900925</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.69228649999999,26.18982242,60.93569456088498</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>cafe coffee day</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T16:34:19Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint00</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>3.7900925</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.69276748,26.18946811,65.61914333698644</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>JD&apos;s Resturant</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T16:40:48Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint00</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>3.7900925</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.69372736,26.18950379,57.82542318260747</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>lake view tea stall</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T16:43:02Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint00</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>3.7900925</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.69507697999998,26.18930897,54.49070939301294</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>siang canteen</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T17:28:53Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint00</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>5.255127</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.69691765999998,26.18948605,84.65575165559488</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>kapili canteen</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T17:37:05Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint00</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>4.2552943</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.69677712999999,26.1887321,58.07199017123186</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Subansiri canteen</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-03T17:58:42Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint0</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>3.7900925</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>gps</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.6946468,26.19292315,49.94728415042382</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>manas canteen</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-08T13:00:51Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>13.254</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>network</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.70008720000001,26.1885751,68.68419704781044</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Barak Canteen</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-08T13:07:08Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>11.882</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>network</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.701701,26.1894221,67.98147035615364</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Umiam canteen</name>
+			<address>N/A</address>
+			<TimeStamp><when>2026-09-08T13:11:29Z</when>
+</TimeStamp>
+			<styleUrl>#waypoint</styleUrl>
+			<ExtendedData>
+				<Data name="accuracy">
+					<displayName>Accuracy</displayName>
+					<value>12.564</value>
+				</Data>
+				<Data name="provider">
+					<displayName>Provider</displayName>
+					<value>network</value>
+				</Data>
+			</ExtendedData>
+			<Point>
+				<coordinates>91.70231560000002,26.1887305,68.08404750321718</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

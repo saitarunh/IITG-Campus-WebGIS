@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IITG Campus WebGIS</title>
+  <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h2>IIT Guwahati Campus Amenities</h2>
+    <p>Explore campus facilities using WebGIS</p>
+  </header>
+
+  <main>
+    <div id="map"></div>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  
+<div id="route-planner">
+  <h3>Campus Route Planner</h3>
+
+  <label for="route-origin">Starting point</label>
+  <select id="route-origin">
+    <option value="">Loading campus places...</option>
+  </select>
+
+  <label for="route-destination">Destination</label>
+  <select id="route-destination">
+    <option value="">Select destination</option>
+  </select>
+
+  <button id="find-route" type="button">Find Shortest Route</button>
+  <p id="route-status" role="status">Loading route planner...</p>
+  <div id="route-result"></div>
+</div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,9 @@
+Flask
+Flask-CORS
+GeoPandas
+Shapely
+pyproj
+pandas
+networkx
+scikit-learn
+numpy
